@@ -1,0 +1,25 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+private/
+credentials.json
+service-account*.json
+
+# Local development
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+build/
+.cache/
+.vscode/
+.idea/
+
+# Temporary exports and backups
+*.tmp
+*.bak
+*.log
