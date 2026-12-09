@@ -1,9 +1,9 @@
 # CreAid-Media Knowledge Base
 
-Privates, versioniertes Wissensarchiv für technische Standards, Skillsets, Workflows, Projektwissen und wiederverwendbare Entwicklungsverfahren.
+Öffentliches, versioniertes Wissensarchiv für zur Veröffentlichung freigegebene technische Standards, Skillsets, Workflows und wiederverwendbare Entwicklungsverfahren.
 
 **Repository:** `kemcap/creaid-knowledge-base`  
-**Status:** Initiale Einrichtung · 04.12.2026  
+**Status:** Öffentliche Wissensbasis · Ablagegrenzen aktualisiert am 09.12.2026  
 **Verbindliche Regeln:** siehe [AGENTS.md](AGENTS.md).
 
 ## Einstieg
@@ -31,8 +31,8 @@ Privates, versioniertes Wissensarchiv für technische Standards, Skillsets, Work
 
 ## Grundprinzip
 
-GitHub ist die maßgebliche, versionierte Ablage für technische Dokumentation und Quellcode. Google Drive ist als Geschäfts- und Medienarchiv vorgesehen und wird separat angebunden. ChatGPT-Projekte dienen der aktiven Zusammenarbeit, nicht als einzige dauerhafte Ablage.
+GitHub enthält ausschließlich ausdrücklich zur Veröffentlichung geeignete Inhalte. Vertrauliche und interne Dokumentationen, detaillierte Projektregister, Kundenunterlagen, Prüfberichte und Sicherungen gehören ausschließlich in die zugriffsgeschützte Google-Drive-Ablage. ChatGPT-Projekte dienen der aktiven Zusammenarbeit, nicht als einzige dauerhafte Ablage. Vor jedem Commit ist die öffentliche Eignung zu prüfen; diese Regel gilt auch für Branches, Issues, Pull Requests und deren Historie.
 
 ## Sicherheit
 
-Keine Passwörter, Token, private Schlüssel, tatsächlichen Secret-Werte, Kundendaten ohne Berechtigung oder Produktionsdatenbanken einchecken. Private Sichtbarkeit ersetzt kein Secret-Management.
+Keine Passwörter, Token, private Schlüssel, tatsächlichen Secret-Werte, Kundendaten ohne Berechtigung oder Produktionsdatenbanken einchecken. Secret-Werte gehören in geeignete Secret-Manager, nicht in Dokumente oder Backups im Klartext. Eine Änderung der Sichtbarkeit oder das Löschen einer Datei ersetzt keine Prüfung der Git-Historie.
