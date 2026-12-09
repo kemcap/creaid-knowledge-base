@@ -17,3 +17,7 @@ Diese Datei gilt für alle Arbeiten in diesem Repository.
 13. Bei Deployments Zielumgebung, Commit/Version, Ergebnis und Rollback-Möglichkeit festhalten.
 14. Dokumentationsstatus kennzeichnen: **verifiziert**, **historisch berichtet**, **angenommen**, **empfohlen** oder **offen**.
 15. Bei Änderungen an Dateien zuerst den bestehenden Inhalt und Git-Status prüfen; Änderungen möglichst klein und nachvollziehbar halten.
+
+## Öffentliche Ablagegrenze (09.12.2026)
+
+Dieses Repository ist öffentlich. Ausschließlich zur Veröffentlichung geeignete Standards, Vorlagen und Dokumentation dürfen hier abgelegt werden. Interne Projektregister, Kundeninformationen, detaillierte Prüfberichte und Sicherungen verbleiben ausschließlich in der zugriffsgeschützten Google-Drive-Ablage. Auch Branches, Issues, Pull Requests und die Git-Historie sind als öffentlich zu behandeln. Bei Zweifeln nichts veröffentlichen; vorhandene Inhalte gesondert prüfen. Secret-Werte bleiben in geeigneten Secret-Managern.
